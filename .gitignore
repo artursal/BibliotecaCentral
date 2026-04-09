@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Configurações Sensíveis (SENHAS)
+config/connection.ini
+
+# Logs e Temporários
+*.log
+*.tmp
+temp_*.sql
+diagnostico_*.sql
+*_out.txt
+*.txt
+
+# Exceções (Arquivos de texto que devem subir)
+!README.md
+!requirements.txt
+!armaz_dbs.txt
+!zdf_tables.txt
+!triggers_tables.txt
+!relatorio_*.txt
+
+# Relatórios Galatea (Obrigatórios)
+!reports/*.md
+!reports/*.html
+!reports/*.sql
