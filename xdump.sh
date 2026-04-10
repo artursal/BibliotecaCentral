@@ -62,9 +62,7 @@ psql -h 127.0.0.1 -p "$PORTA" "$DB" \
 #    Trava SOMENTE essas 3 tabelas, não o banco inteiro
 echo "Rodando VACUUM FULL (cirúrgico: logins, worklogs, nfiscaiserrors)..."
 psql -h 127.0.0.1 -p "$PORTA" "$DB" -c \
-    "VACUUM (FULL, ANALYZE, VERBOSE) logins;
-     VACUUM (FULL, ANALYZE, VERBOSE) worklogs;
-     VACUUM (FULL, ANALYZE, VERBOSE) nfiscaiserrors;" >> "$LOG_FILE" 2>&1
+    "VACUUM (FULL, ANALYZE, VERBOSE) logins, worklogs, nfiscaiserrors;" >> "$LOG_FILE" 2>&1
 
 # ── 5. VACUUM concorrente nas demais tabelas (sem lock global) ────────────────
 #    -z = ANALYZE junto | -j 4 = 4 workers paralelos | SEM -F (não é FULL)

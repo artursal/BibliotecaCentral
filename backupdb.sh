@@ -1,4 +1,4 @@
-/srv/sdb/diversos/xdump.sh agondb $1
+#/srv/sdb/diversos/xdump.sh agondb $1
 /srv/sdb/diversos/xdump.sh aragondb $1
 /srv/sdb/diversos/xdump.sh arbeitdb $1
 #/srv/sdb/diversos/xdump.sh arbeitesdb $1
@@ -24,6 +24,7 @@
 #/srv/sdb/diversos/xdump.sh mooca $1
 /srv/sdb/diversos/xdump.sh multinstdb $1
 /srv/sdb/diversos/xdump.sh palomadb $1
+/srv/sdb/diversos/xdump.sh pbkdb $1
 /srv/sdb/diversos/xdump.sh rbcomerciodb $1
 /srv/sdb/diversos/xdump.sh rbmaisdb $1
 #/srv/sdb/diversos/xdump.sh renata $1
@@ -37,3 +38,6 @@
 /srv/sdb/diversos/xdump.sh tecfluxdb $1
 /srv/sdb/diversos/xdump.sh tecfluxtestedb $1
 /srv/sdb/diversos/xdump.sh tiffanydb $1
+
+# --- Notificação Final ---
+/usr/bin/python3 /srv/sdb/diversos/heartbeat_thor.py

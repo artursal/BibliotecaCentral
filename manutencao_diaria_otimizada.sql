@@ -90,15 +90,7 @@ WHERE
 
 COMMIT;
 
--- ============================================================================
--- VACUUM FULL cirúrgico — apenas nas 3 tabelas com DELETE massivo
--- Trava apenas essas tabelas, não o banco inteiro
--- Tempo estimado: muito menor do que vacuumdb -F -d comfitasdb (todas)
--- ============================================================================
-
-VACUUM (FULL, ANALYZE, VERBOSE) logins;
-VACUUM (FULL, ANALYZE, VERBOSE) worklogs;
-VACUUM (FULL, ANALYZE, VERBOSE) nfiscaiserrors;
+-- VACUUM removido para execução via shell (evitar erro de transação)
 
 -- Para as demais 237 tabelas: plain VACUUM concorrente (sem lock)
 -- Executar separado no shell:
